@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio and CV of Theis Østergaard Hove, BSc student in Artificial Intelligence and Data at DTU.">
+  <meta name="author" content="Theis Østergaard Hove">
+  <meta property="og:title" content="Theis Østergaard Hove | Portfolio">
+  <meta property="og:description" content="Artificial Intelligence and Data student with experience in machine learning, data science, and systems programming.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b1220">
+  <title>Theis Østergaard Hove | Portfolio</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Go to the top">TH</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Open navigation</span>
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero container" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">AI &amp; Data Student</p>
+        <h1 id="hero-title">Theis Østergaard Hove</h1>
+        <p class="hero-text">I am a BSc student at the Technical University of Denmark, interested in machine learning, data science, and low-level systems. I enjoy turning complex problems into practical, well-tested solutions.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">View projects</a>
+          <a class="button secondary" href="Theis_Hove_CV.pdf" target="_blank" rel="noopener">Open CV <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <aside class="hero-card reveal" aria-label="Profile summary">
+        <div class="monogram" aria-hidden="true">TH</div>
+        <div>
+          <p class="card-label">Currently</p>
+          <p>Studying Artificial Intelligence and Data at DTU</p>
+        </div>
+        <div>
+          <p class="card-label">Focus</p>
+          <p>Machine learning, data analysis, and systems programming</p>
+        </div>
+        <div>
+          <p class="card-label">Languages</p>
+          <p>Danish · English</p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section container" id="about" aria-labelledby="about-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">About</p>
+        <h2 id="about-title">A practical approach to technical problems</h2>
+      </div>
+      <div class="about-grid">
+        <p class="lead reveal">My studies combine statistical methods, software development, and modern machine learning. Through course and group projects, I have worked with high-dimensional biological data, image classification, large language model evaluation, and operating-system development.</p>
+        <div class="skills reveal" aria-label="Technical skills">
+          <h3>Technical skills</h3>
+          <div class="skill-group">
+            <h4>Programming &amp; data science</h4>
+            <ul class="tag-list"><li>Python</li><li>C</li><li>SQL</li><li>NumPy</li><li>Pandas</li><li>scikit-learn</li><li>PyTorch</li><li>Jupyter</li></ul>
+          </div>
+          <div class="skill-group">
+            <h4>Tools</h4>
+            <ul class="tag-list"><li>Git</li><li>Linux</li><li>Docker</li><li>Bash</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt-section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Education</p>
+          <h2 id="education-title">Academic background</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-date">2024 – Present</div>
+            <div><h3>Technical University of Denmark (DTU)</h3><p class="item-subtitle">BSc in Artificial Intelligence and Data</p><p>Relevant coursework includes Machine Learning, Deep Learning, Statistical Learning, Scientific Programming, Data Analysis, Reinforcement Learning, and Operating Systems.</p></div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-date">2023</div>
+            <div><h3>Oure Højskole</h3><p>Attended a residential folk high school with a focus on sport, teamwork, and personal development.</p></div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-date">2020 – 2023</div>
+            <div><h3>H.C. Ørsted Gymnasium</h3><p class="item-subtitle">HTX</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Selected projects</p>
+        <h2 id="projects-title">Work across data, AI, and systems</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card reveal"><div class="project-number">01</div><h3>Sparse Single-Cell ATAC-seq Analysis</h3><p class="project-meta">DTU Group Project</p><p>Worked with high-dimensional sparse biological datasets and implemented methods for analysis and dimensionality reduction. Compared model performance using quantitative metrics and visualizations.</p><ul class="tag-list"><li>Python</li><li>Data analysis</li><li>Visualization</li></ul></article>
+        <article class="project-card reveal"><div class="project-number">02</div><h3>Active Learning for Image Classification</h3><p class="project-meta">DTU Course Project</p><p>Investigated uncertainty-based and query-based sampling strategies for selecting informative training samples. Evaluated their effect on performance and annotation efficiency.</p><ul class="tag-list"><li>PyTorch</li><li>Computer vision</li><li>Active learning</li></ul></article>
+        <article class="project-card reveal"><div class="project-number">03</div><h3>Ethical Bias in Large Language Models</h3><p class="project-meta">DTU Group Project</p><p>Investigated potential bias in model responses. Used hypothesis testing and confidence intervals to compare behavior across repeated experiments.</p><ul class="tag-list"><li>Statistics</li><li>LLMs</li><li>Hypothesis testing</li></ul></article>
+        <article class="project-card reveal"><div class="project-number">04</div><h3>Operating Systems Development</h3><p class="project-meta">xv6 · DTU Course Project</p><p>Implemented scheduling functionality, system calls, and kernel features in C, working with process management, runtime metrics, priorities, and scheduler modifications.</p><ul class="tag-list"><li>C</li><li>xv6</li><li>Operating systems</li></ul></article>
+      </div>
+    </section>
+
+    <section class="section alt-section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">Experience</p><h2 id="experience-title">Work experience</h2></div>
+        <div class="experience-grid">
+          <article class="experience-card reveal"><div><p class="date">October 2023</p><h3>Instructor</h3><p class="item-subtitle">Oure Højskole</p></div><ul><li>Taught and supervised students in mountain biking, climbing, and kayaking.</li><li>Organized activities, supported participant safety, and developed planning and leadership skills.</li></ul></article>
+          <article class="experience-card reveal"><div><p class="date">January – March 2024</p><h3>Juicer</h3><p class="item-subtitle">Joe &amp; The Juice</p></div><ul><li>Delivered customer service in a fast-paced environment.</li><li>Worked effectively in a team and handled multiple tasks under time pressure.</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-card reveal">
+        <div><p class="eyebrow">Contact</p><h2 id="contact-title">Let’s connect</h2><p>I am always interested in learning opportunities, technical projects, and conversations about AI, data, and software development.</p></div>
+        <div class="contact-links">
+          <a href="mailto:26318814@skku.edu"><span>Email</span><strong>26318814@skku.edu</strong></a>
+          <a href="https://github.com/TheisTheGreat" target="_blank" rel="noopener"><span>GitHub</span><strong>github.com/TheisTheGreat</strong></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container"><p>© <span id="year"></span> Theis Østergaard Hove</p><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
