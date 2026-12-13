@@ -21,7 +21,7 @@ A responsive personal portfolio built for the SWE2021 Personal Homepage assignme
 The site uses plain HTML, CSS, and JavaScript. No build step or external dependency is required. Edit text in `index.html` and colors near the top of `styles.css`.
 
 ## Privacy check
-The page contains only an email address and a GitHub link as contact information. It does not display a phone number or home address.
+The page contains only a GitHub link as contact information. It does not display a phone number or home address.
 
 ## AI disclosure
 The initial site structure, styling, and code were created with assistance from Microsoft Copilot. The owner reviewed and selected the personal content.
